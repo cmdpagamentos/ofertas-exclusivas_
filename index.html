@@ -4,123 +4,266 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quitar suas dívidas | Ofertas Exclusivas</title>
+<meta name="theme-color" content="#070d1b">
+
+<title>Ofertas Exclusivas | Especial de Virada</title>
 
 <style>
-* { box-sizing:border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
- margin:0;
- font-family:Arial,sans-serif;
- background:linear-gradient(135deg,#061126,#102b55);
- color:white;
+  font-family: Arial, sans-serif;
+  background: #070d1b;
+  color: #fff;
 }
 
 header {
- padding:25px 7%;
- font-size:18px;
- font-weight:bold;
- letter-spacing:2px;
+  height: 72px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #172541;
 }
 
-header span { color:#48a0ff; }
+.logo {
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.logo span {
+  color: #398cff;
+}
+
+.header-tag {
+  font-size: 10px;
+  color: #8dbbff;
+  background: #102448;
+  padding: 9px 13px;
+  border-radius: 30px;
+}
 
 main {
- max-width:1000px;
- margin:auto;
- padding:65px 25px;
+  max-width: 1050px;
+  margin: auto;
+  padding: 65px 25px;
 }
 
-.subtitle {
- color:#65dcff;
- font-weight:bold;
- letter-spacing:2px;
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #5dbdff;
+  margin-bottom: 18px;
 }
 
 h1 {
- font-size:clamp(38px,7vw,70px);
- line-height:1.08;
- margin:25px 0;
- font-weight:900;
+  font-size: clamp(38px, 5.5vw, 61px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  max-width: 580px;
 }
 
-h1 span { color:#55a1ff; }
+h1 span {
+  color: #398cff;
+}
 
 .description {
- color:#c2d1e9;
- font-size:17px;
- line-height:1.7;
- max-width:600px;
-}
-
-.promo {
- margin-top:40px;
- padding:35px 20px;
- text-align:center;
- border:2px dashed #61b5ff;
- border-radius:22px;
- background:linear-gradient(135deg,#123c7a,#071a39);
-}
-
-.promo strong {
- display:block;
- font-size:clamp(65px,12vw,110px);
- color:#fff;
-}
-
-.promo strong span { color:#62ddff; }
-
-.promo p {
- color:#c7dcff;
- font-weight:bold;
- letter-spacing:2px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #9cabc5;
+  margin-top: 18px;
+  max-width: 440px;
 }
 
 .button {
- display:inline-block;
- margin-top:28px;
- padding:17px 25px;
- border-radius:12px;
- background:#287bff;
- color:white;
- text-decoration:none;
- font-weight:bold;
+  display: inline-block;
+  margin-top: 25px;
+  padding: 16px 22px;
+  background: linear-gradient(100deg,#287bff,#1554df);
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px #287bff35;
+  text-align: center;
+}
+
+.button:hover {
+  background: #4590ff;
+}
+
+.return-note {
+  margin-top: 13px;
+  color: #9cabc5;
+  font-size: 11px;
+  line-height: 1.5;
+  max-width: 380px;
+}
+
+.promo {
+  background: linear-gradient(145deg,#102b56,#0b1931);
+  border: 1px solid #254a7e;
+  border-radius: 22px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 20px 50px #0004;
+}
+
+.promo-label {
+  font-size: 11px;
+  color: #a9caff;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.number {
+  font-size: 100px;
+  font-weight: 900;
+  letter-spacing: -7px;
+  margin: 15px 0;
+}
+
+.number span {
+  font-size: 45px;
+  color: #55caff;
+}
+
+.promo-bottom {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #65caff;
+}
+
+.promo-note {
+  font-size: 11px;
+  color: #93a9ca;
+  margin-top: 17px;
+}
+
+.section-title {
+  margin-top: 65px;
+  margin-bottom: 18px;
+  font-size: 17px;
 }
 
 .benefits {
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
- margin-top:45px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 13px;
 }
 
 .benefit {
- padding:22px;
- background:#102448;
- border:1px solid #294c7d;
- border-radius:15px;
+  background: #0d1930;
+  border: 1px solid #1b3154;
+  border-radius: 13px;
+  padding: 18px;
 }
 
-.benefit h3 { color:#66b4ff; }
+.benefit .icon {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.benefit h3 {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
 
 .benefit p {
- color:#b9c9e0;
- font-size:13px;
- line-height:1.5;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #92a2bd;
+}
+
+.signup {
+  margin-top: 45px;
+  background: linear-gradient(110deg,#10264a,#0c1b35);
+  border: 1px solid #254a7e;
+  border-radius: 17px;
+  padding: 27px;
+  text-align: center;
+}
+
+.signup h2 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.signup p {
+  font-size: 12px;
+  color: #a3b3ce;
+}
+
+.signup .button {
+  margin-top: 18px;
 }
 
 footer {
- margin-top:50px;
- padding:25px;
- border-top:1px solid #294c7d;
- color:#9aacc8;
- font-size:11px;
- line-height:1.6;
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #172541;
+  font-size: 10px;
+  line-height: 1.7;
+  color: #7586a3;
 }
 
-@media(max-width:650px) {
- .benefits { grid-template-columns:1fr; }
- main { padding-top:45px; }
+@media(max-width:700px) {
+  header {
+    padding: 0 5%;
+    height: 65px;
+  }
+
+  .logo {
+    font-size: 12px;
+  }
+
+  main {
+    padding: 45px 20px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  h1 {
+    font-size: 43px;
+  }
+
+  .number {
+    font-size: 85px;
+  }
+
+  .benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .benefit {
+    padding: 15px;
+  }
+
+  .signup {
+    padding: 23px 18px;
+  }
+
+  .signup .button {
+    width: 100%;
+  }
 }
 </style>
 </head>
@@ -128,73 +271,125 @@ footer {
 <body>
 
 <header>
- OFERTAS <span>EXCLUSIVAS</span>
+  <div class="logo">
+    OFERTAS <span>EXCLUSIVAS</span>
+  </div>
+
+  <div class="header-tag">
+    ESPECIAL DE VIRADA
+  </div>
 </header>
 
 <main>
 
-<div class="subtitle">
-🔥 ESPECIAL DE VIRADA
+<section class="hero">
+
+<div>
+
+  <div class="label">
+    ✦ OPORTUNIDADE ESPECIAL
+  </div>
+
+  <h1>
+    QUITE SUAS DÍVIDAS COM ATÉ
+    <span>50% OFF!</span>
+  </h1>
+
+  <p class="description">
+    Comece um novo ciclo com mais tranquilidade.
+    Cadastre seu e-mail para receber oportunidades
+    de negociação, descontos e ofertas especiais.
+  </p>
+
+  <a class="button"
+  href="https://e0ac3543.sibforms.com/serve/MUIFAGV1er7Cnzv4g0F4zbQ3FhcPlm70Y68cDOSIX7xI8uTanMWDwc3cTjzMJCnwy2bihJm3Tq53Xfbb1NeWSp41i1379n3GJi07gW00EwDMiIvt6-jKcLwPaJqvy-JPHzWXltJz2EJ4itO03WHgtZga9qCkonTrUK4qeqfZ9a4bsoo1scUebz4adjg1K3HwRtuYu8KnKU4BEotZUg=="
+  target="_blank"
+  rel="noopener">
+    CADASTRAR E-MAIL PARA RECEBER OFERTAS →
+  </a>
+
+  <p class="return-note">
+    Iremos analisar seu cadastro e em breve daremos o retorno.
+  </p>
+
 </div>
-
-<h1>
- QUITAR SUAS DÍVIDAS COM ATÉ
- <span>50% DE DESCONTO!</span>
-</h1>
-
-<p class="description">
-Comece o novo ano com mais tranquilidade.
-Descubra oportunidades de negociação,
-descontos e ofertas especiais para aliviar
-seu orçamento e organizar suas contas.
-</p>
 
 <div class="promo">
- <p>OPORTUNIDADE ESPECIAL</p>
- <strong>50<span>%</span></strong>
- <p>DE DESCONTO</p>
-</div>
 
-<a class="button" href="#cadastro">
- QUERO RECEBER AS OFERTAS →
-</a>
+  <div class="promo-label">
+    DESCONTOS DE ATÉ
+  </div>
 
-<section class="benefits">
+  <div class="number">
+    50<span>%</span>
+  </div>
 
-<div class="benefit">
-<h3>💰 Economize</h3>
-<p>Conheça oportunidades para pagar menos.</p>
-</div>
+  <div class="promo-bottom">
+    OFF NA VIRADA
+  </div>
 
-<div class="benefit">
-<h3>📉 Negocie</h3>
-<p>Confira condições especiais de negociação.</p>
-</div>
+  <p class="promo-note">
+    Consulte as condições de cada oferta.
+  </p>
 
-<div class="benefit">
-<h3>📩 Receba ofertas</h3>
-<p>Receba novidades diretamente no seu e-mail.</p>
 </div>
 
 </section>
 
-<section id="cadastro" style="text-align:center;padding:40px 0;">
-<h2>Receba nossas ofertas!</h2>
-<p>Cadastre seu e-mail para acompanhar as oportunidades.</p>
+<h2 class="section-title">
+  Economize mais. Comece melhor.
+</h2>
 
-<a class="button"
-href="https://e0ac3543.sibforms.com/serve/MUIFAGV1er7Cnzv4g0F4zbQ3FhcPlm70Y68cDOSIX7xI8uTanMWDwc3cTjzMJCnwy2bihJm3Tq53Xfbb1NeWSp41i1379n3GJi07gW00EwDMiIvt6-jKcLwPaJqvy-JPHzWXltJz2EJ4itO03WHgtZga9qCkonTrUK4qeqfZ9a4bsoo1scUebz4adjg1K3HwRtuYu8KnKU4BEotZUg=="
-target="_blank" rel="noopener">
-FAZER CADASTRO →
-</a>
+<section class="benefits">
+
+  <div class="benefit">
+    <div class="icon">💰</div>
+    <h3>Mais economia</h3>
+    <p>Encontre oportunidades para pagar menos.</p>
+  </div>
+
+  <div class="benefit">
+    <div class="icon">📉</div>
+    <h3>Negocie suas contas</h3>
+    <p>Confira campanhas e condições especiais.</p>
+  </div>
+
+  <div class="benefit">
+    <div class="icon">✉️</div>
+    <h3>Receba novidades</h3>
+    <p>Cupons e ofertas diretamente no e-mail.</p>
+  </div>
+
+</section>
+
+<section class="signup">
+
+  <h2>Não perca nenhuma oportunidade.</h2>
+
+  <p>
+    Cadastre seu e-mail e acompanhe as próximas ofertas.
+  </p>
+
+  <a class="button"
+  href="https://e0ac3543.sibforms.com/serve/MUIFAGV1er7Cnzv4g0F4zbQ3FhcPlm70Y68cDOSIX7xI8uTanMWDwc3cTjzMJCnwy2bihJm3Tq53Xfbb1NeWSp41i1379n3GJi07gW00EwDMiIvt6-jKcLwPaJqvy-JPHzWXltJz2EJ4itO03WHgtZga9qCkonTrUK4qeqfZ9a4bsoo1scUebz4adjg1K3HwRtuYu8KnKU4BEotZUg=="
+  target="_blank"
+  rel="noopener">
+    CADASTRAR MEU E-MAIL →
+  </a>
+
+  <p class="return-note" style="margin:12px auto 0;">
+    Iremos analisar seu cadastro e em breve daremos o retorno.
+  </p>
+
 </section>
 
 </main>
 
 <footer>
-Os descontos dependem das condições reais de cada credor,
-lojista ou campanha. A página não garante abatimento de dívidas.
-Verifique sempre as regras antes de contratar ou pagar.
+  Descontos sujeitos à disponibilidade e às condições de cada credor ou campanha.
+  Não há garantia de abatimento de dívidas. Verifique as regras antes de contratar
+  ou pagar. Ao se cadastrar, você concorda em receber comunicações promocionais
+  e pode cancelar a inscrição pelo link presente nos e-mails.
 </footer>
 
 </body>
